@@ -1,0 +1,11 @@
+- datapaths:
+    - /autodl-fs/data/evo2-finetune/genome_data/training_uniprot_bed12/subset_10k.fa
+  output_dir: /autodl-fs/data/evo2-finetune/preprocessed
+  output_prefix: subset_10k
+  train_split: 0.9
+  valid_split: 0.05
+  test_split: 0.05
+  hf_tokenizer_model_path: /autodl-fs/data/bionemo-framework/bionemo-recipes/recipes/evo2_megatron/tokenizers/nucleotide_fast_tokenizer_256
+  workers: 1
+  seed: 42
+  overwrite: true

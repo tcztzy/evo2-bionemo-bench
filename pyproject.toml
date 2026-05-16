@@ -1,0 +1,29 @@
+[project]
+name = "evo2-bionemo-bench"
+version = "0.1.0"
+description = "Scalable Evo2 genomic language model benchmark suite using NVIDIA BioNeMo"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch",
+    "bionemo-evo2",
+    "megatron-bridge",
+    "megatron-core",
+    "biopython",
+    "pyfaidx",
+    "omegaconf",
+    "pyyaml",
+    "matplotlib>=3.8",
+    "tqdm",
+]
+
+[tool.uv]
+prerelease = "allow"
+
+[tool.uv.sources]
+# Point to local clones if you have them — otherwise these come from PyPI/NVIDIA index
+# bionemo-evo2 = { path = "/path/to/bionemo-recipes/recipes/evo2_megatron", editable = true }
+# megatron-bridge = { path = "/path/to/megatron-bridge", editable = true }
+
+[[tool.uv.index]]
+name = "nvidia-pypi"
+url = "https://pypi.nvidia.com"

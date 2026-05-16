@@ -1,0 +1,9 @@
+- dataset_split: train
+  dataset_weight: 1.0
+  dataset_prefix: /autodl-fs/data/evo2-finetune/preprocessed/ncorf_splice_context_1000bp_nucleotide_fast_tokenizer_256_train
+- dataset_split: validation
+  dataset_weight: 1.0
+  dataset_prefix: /autodl-fs/data/evo2-finetune/preprocessed/ncorf_splice_context_1000bp_nucleotide_fast_tokenizer_256_val
+- dataset_split: test
+  dataset_weight: 1.0
+  dataset_prefix: /autodl-fs/data/evo2-finetune/preprocessed/ncorf_splice_context_1000bp_nucleotide_fast_tokenizer_256_test

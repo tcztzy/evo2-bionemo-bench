@@ -1,0 +1,33 @@
+- datapaths:
+    - /autodl-fs/data/evo2-finetune/genome_data/ncorf/genomic4096_sliding8192/ncorf_genomic4096_sliding8192_stride4096_train.fa
+  output_dir: /autodl-fs/data/evo2-finetune/preprocessed
+  output_prefix: ncorf_genomic4096_sliding8192_stride4096_trainonly
+  train_split: 1.0
+  valid_split: 0.0
+  test_split: 0.0
+  hf_tokenizer_model_path: /autodl-fs/data/bionemo-framework/bionemo-recipes/recipes/evo2_megatron/tokenizers/nucleotide_fast_tokenizer_256
+  workers: 1
+  seed: 42
+  overwrite: true
+- datapaths:
+    - /autodl-fs/data/evo2-finetune/genome_data/ncorf/genomic4096_sliding8192/ncorf_genomic4096_sliding8192_stride4096_val.fa
+  output_dir: /autodl-fs/data/evo2-finetune/preprocessed
+  output_prefix: ncorf_genomic4096_sliding8192_stride4096_valonly
+  train_split: 1.0
+  valid_split: 0.0
+  test_split: 0.0
+  hf_tokenizer_model_path: /autodl-fs/data/bionemo-framework/bionemo-recipes/recipes/evo2_megatron/tokenizers/nucleotide_fast_tokenizer_256
+  workers: 1
+  seed: 42
+  overwrite: true
+- datapaths:
+    - /autodl-fs/data/evo2-finetune/genome_data/ncorf/genomic4096_sliding8192/ncorf_genomic4096_sliding8192_stride4096_test.fa
+  output_dir: /autodl-fs/data/evo2-finetune/preprocessed
+  output_prefix: ncorf_genomic4096_sliding8192_stride4096_testonly
+  train_split: 1.0
+  valid_split: 0.0
+  test_split: 0.0
+  hf_tokenizer_model_path: /autodl-fs/data/bionemo-framework/bionemo-recipes/recipes/evo2_megatron/tokenizers/nucleotide_fast_tokenizer_256
+  workers: 1
+  seed: 42
+  overwrite: true

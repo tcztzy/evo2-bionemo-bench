@@ -1,0 +1,9 @@
+- dataset_split: train
+  dataset_weight: 1.0
+  dataset_prefix: /autodl-fs/data/evo2-finetune/preprocessed/ncorf_genomic4096_sliding8192_stride4096_trainonly_nucleotide_fast_tokenizer_256_train
+- dataset_split: validation
+  dataset_weight: 1.0
+  dataset_prefix: /autodl-fs/data/evo2-finetune/preprocessed/ncorf_genomic4096_sliding8192_stride4096_valonly_nucleotide_fast_tokenizer_256_train
+- dataset_split: test
+  dataset_weight: 1.0
+  dataset_prefix: /autodl-fs/data/evo2-finetune/preprocessed/ncorf_genomic4096_sliding8192_stride4096_testonly_nucleotide_fast_tokenizer_256_train
